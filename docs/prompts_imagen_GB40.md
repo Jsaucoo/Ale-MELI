@@ -131,6 +131,21 @@ Edit the previous image, keeping the same composition, camera angle, open hood a
 No text anywhere in the image except the real product label. Square 1:1.
 ```
 
+### Foto 3 · Corregir solo las pinzas (cuando lo demás ya quedó bien)
+```
+Edit the previous image. Change ONLY the clamps and their cables; keep everything else exactly the same (product, hands, engine, light, background, framing).
+
+The car battery has two terminals on its top:
+- LEFT terminal = POSITIVE (+), marked with a red plastic cover and a "+" sign.
+- RIGHT terminal = NEGATIVE (-), bare grey metal, marked with a "-" sign.
+
+Exactly two clamps, no more:
+- The RED clamp with the RED cable bites the LEFT POSITIVE (+) terminal. Its metal jaws are visibly closed around the terminal post.
+- The BLACK clamp with the BLACK cable bites the RIGHT NEGATIVE (-) terminal. Its metal jaws are visibly closed around the terminal post.
+
+Both cables run from the clamps, slack and naturally curved, into the end of the NOCO GB40 device. The red clamp never touches the negative terminal, the black clamp never touches the positive terminal, and no clamp rests on plastic, the engine cover or the air.
+```
+
 **Si igual se ve artificial**, pedile en el mismo chat cualquiera de estas correcciones:
 - `Make it look like an unedited photo taken with a smartphone camera: slight noise, natural white balance, nothing retouched.`
 - `Reduce the sharpness of the background and make the light more uneven and natural, with real shadows.`
