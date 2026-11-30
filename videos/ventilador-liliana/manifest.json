@@ -1,0 +1,411 @@
+{
+ "schema_version": "1.0",
+ "created": "2026-11-30T11:00:00",
+ "id": "ventilador-liliana-30s",
+ "brief": {
+  "prompt": "corto de 30 segundos en donde promocione un ventilador liliana",
+  "kind": "product",
+  "length_s": 30,
+  "aspect": "9:16",
+  "fps": 24,
+  "style": "realistic warm summer product commercial, bright natural daylight in a modern Argentine home, clean whites and soft wood tones, natural skin, 35mm film still",
+  "audio": {
+   "narration": true,
+   "music": true,
+   "sfx": true,
+   "lip_sync": false,
+   "music_file": null,
+   "language": "es"
+  },
+  "captions": "burned",
+  "deliverables": [
+   "9:16",
+   "1:1"
+  ],
+  "commercial_use": true,
+  "defaults_used": [
+   "kind product (por la consigna)",
+   "30 s (pedido)",
+   "9:16 vertical por Mercado Libre/Instagram/TikTok + 1:1",
+   "fps 24",
+   "voz en off rioplatense + música + sfx",
+   "subtítulos quemados (vertical)",
+   "uso comercial: sí (es para vender)",
+   "modelo de ventilador genérico blanco 20\" hasta tener foto real del Liliana; la marca va en texto, no generada en la imagen",
+   "destino Google Colab L4, tope 10 unidades (pendiente de aprobación)"
+  ]
+ },
+ "target": {
+  "kind": "google_colab",
+  "url": "",
+  "gpu": "L4",
+  "vram_gb": 24,
+  "budget": {
+   "max_gpu_minutes": 90,
+   "max_credits": 10,
+   "credit_unit": "compute units",
+   "deadline_minutes": null
+  }
+ },
+ "tier": "standard",
+ "tier_reason": "Google Colab L4 24 GB",
+ "caps": {
+  "still_retries": 3,
+  "still_variants": 2,
+  "video_retries": 2,
+  "continuity_regens": 2,
+  "max_renders": 60,
+  "max_gpu_minutes": 90,
+  "pass_mean": 4.0,
+  "pass_min": 3
+ },
+ "gates": {
+  "bible": "human",
+  "plan": "approved",
+  "spend": "human",
+  "final": "human"
+ },
+ "stages": {
+  "intake": "done",
+  "preflight": "pending",
+  "bible": "pending",
+  "plan": "pending",
+  "stills": "pending",
+  "video": "pending",
+  "continuity": "pending",
+  "audio": "pending",
+  "post": "pending",
+  "assembly": "pending",
+  "critique": "pending"
+ },
+ "bible": {
+  "path": "ventilador-liliana-30s/bible.md",
+  "logline": "Verano argentino: el ventilador Liliana trae el aire fresco a toda la casa.",
+  "cast": [
+   {
+    "id": "fan",
+    "descriptor": "white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text",
+    "ref_image": null,
+    "seed": null
+   },
+   {
+    "id": "mom",
+    "descriptor": "Argentine woman in her late 30s, shoulder-length brown hair, light blue linen shirt, warm smile, real-person look",
+    "ref_image": null,
+    "seed": null
+   },
+   {
+    "id": "kid",
+    "descriptor": "Argentine girl about 8 years old, dark hair in a ponytail, yellow t-shirt",
+    "ref_image": null,
+    "seed": null
+   }
+  ],
+  "style": "realistic summer commercial, warm daylight",
+  "lut": null,
+  "voice": "warm friendly Rioplatense Spanish female VO, conversational"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "beat": "1 gancho: calor",
+   "start_s": 0.0,
+   "duration_s": 3,
+   "type": "product",
+   "framing": "medium",
+   "camera": "static locked-off",
+   "cast": [
+    "mom"
+   ],
+   "location": "living",
+   "narration": "Llegó el verano… y con él, el calor.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. The woman in a light blue linen shirt sits on a sofa at frame centre fanning herself with a magazine, tired from the heat, a thermometer on the wall reading 38 degrees.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. She fans herself slowly and sighs, a curtain hangs completely still.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s02",
+   "beat": "2 presentación",
+   "start_s": 3.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "medium",
+   "camera": "slow push-in",
+   "cast": [
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Por eso llegó tu Liliana.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. Hero shot: a white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text standing at frame centre in the living room, sunlight from a window at frame left, a green plant beside it.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in toward the fan; the blades start to spin and the plant leaves begin to move.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s03",
+   "beat": "3 aire potente",
+   "start_s": 7.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "wide",
+   "camera": "static locked-off",
+   "cast": [
+    "mom",
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Aire potente para todo el ambiente.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. The woman stands at frame right with her eyes closed and her hair blowing back, the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text running at frame left, white curtains billowing.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. Her hair and the curtains move strongly in the breeze; she smiles with relief.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s04",
+   "beat": "4 oscilación",
+   "start_s": 11.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "wide",
+   "camera": "slow orbit",
+   "cast": [
+    "fan",
+    "kid"
+   ],
+   "location": "living",
+   "narration": "Oscila y llega a cada rincón.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. The white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text at frame centre-left oscillating, the girl in a yellow t-shirt drawing at a table at frame right, paper sheets on the table.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow orbit right. The fan head turns side to side; the paper sheets lift gently each time it passes the girl.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s05",
+   "beat": "5 calidad: detalles",
+   "start_s": 15.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "close-up",
+   "camera": "slow orbit",
+   "cast": [
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Rejilla metálica, base firme y velocidades a tu medida.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. Close-up of the white metal grille and the white motor housing of the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text, a hand turning the rotary speed knob.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow orbit left. The hand turns the knob; the blades speed up smoothly; the fan stays steady.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s06",
+   "beat": "6 altura regulable",
+   "start_s": 19.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "medium",
+   "camera": "slow tilt up",
+   "cast": [
+    "fan",
+    "mom"
+   ],
+   "location": "bedroom",
+   "narration": "Regulás la altura en segundos.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, bright Argentine bedroom with white walls and light wood floor. The woman adjusts the telescopic pole of the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text next to a bed with white sheets.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow tilt up as she raises the fan head to a higher position and tightens the pole.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s07",
+   "beat": "7 noche silenciosa",
+   "start_s": 23.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "medium",
+   "camera": "static locked-off",
+   "cast": [
+    "kid",
+    "fan"
+   ],
+   "location": "bedroom",
+   "narration": "Y de noche, dormís fresco y tranquilo.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, soft blue moonlight and a warm bedside lamp, Argentine child's bedroom at night. The girl asleep peacefully in bed, the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text running on low speed beside the bed at frame right, curtains moving softly.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. Curtains sway softly; the girl sleeps calmly.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s08",
+   "beat": "8 cierre",
+   "start_s": 27.0,
+   "duration_s": 3,
+   "type": "title",
+   "framing": "wide",
+   "camera": "slow push-in",
+   "cast": [
+    "fan"
+   ],
+   "location": "studio",
+   "narration": "Ventilador Liliana. Pedilo hoy.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic product photo, vertical frame. The white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text standing at frame lower third on a soft light-blue seamless background, bright even studio light, large empty space above for the end title.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in; the blades spin smoothly.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  }
+ ],
+ "audio": {
+  "voiceover": {
+   "route": "audio.voice",
+   "status": "pending",
+   "params": {},
+   "seed": 3
+  },
+  "music": {
+   "route": "audio.music",
+   "status": "pending",
+   "params": {
+    "tags": "bright upbeat acoustic summer pop, 105 bpm, ukulele, claps and light percussion, happy, no vocals",
+    "lyrics": "[instrumental]"
+   }
+  },
+  "sfx": [
+   {
+    "route": "audio.sfx",
+    "status": "pending",
+    "params": {
+     "prompt": "electric fan switching on and spinning up, steady soft whirring breeze",
+     "seconds": 4
+    }
+   }
+  ]
+ },
+ "post": [],
+ "assembly": {
+  "status": "pending",
+  "xfade": 0.0,
+  "beats_file": null,
+  "captions": "burned",
+  "exports": [
+   {
+    "aspect": "1:1",
+    "method": "crop",
+    "file": null
+   }
+  ],
+  "output": null
+ },
+ "cost": {
+  "renders": 0,
+  "estimate_gpu_minutes": null,
+  "actual_gpu_minutes": 0,
+  "rates_s_per_render": {},
+  "rates_note": "unverified assumptions"
+ },
+ "log": []
+}
