@@ -71,3 +71,52 @@ Wide 16:9 automotive advertising banner: the NOCO Boost GB40 jump starter (match
 - Luz natural de ventana de costado, o dos lámparas a 45°.
 - Celular a la altura del producto, 1–1,5 m de distancia y zoom 2x para que no se deforme.
 - Después se limpia el fondo con una app de "quitar fondo" (o con la skill `background-matte`) y se exporta en blanco puro.
+
+---
+
+# Las fotos de la publicación de Mercado Libre (en orden)
+
+Todas en **formato cuadrado 1:1**, que es el que usa la galería de Mercado Libre. **Subí siempre la foto real del GB40 como referencia.** La foto 1 es una **edición de tu foto real**, no una imagen inventada.
+
+## Foto 1 · Principal (fondo blanco)
+*Subí tu foto real del GB40 y pegá esto. La IA solo limpia el fondo y la luz.*
+```
+Edit the attached photo: keep the NOCO Boost GB40 jump starter exactly as it is (same shape, buttons, colors, labels and proportions, do not redraw or alter the product). Remove the background and replace it with a pure white seamless background (#FFFFFF). Center the product in a three-quarter front view, filling about 85% of a square 1:1 frame. Even soft studio lighting, a very subtle natural shadow under the product, sharp focus. No text, no added logos, no watermark, no props, no borders.
+```
+
+## Foto 2 · Con sus accesorios
+```
+Professional e-commerce photo of the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) laid out with everything included in the box: the red and black battery clamps neatly arranged beside it and the USB charging cable coiled next to it, flat-lay seen from a slightly elevated angle, on a light grey to white background, soft even studio lighting, sharp focus on every item, clean and organized composition, square 1:1, no text, no logos added.
+```
+
+## Foto 3 · En uso con un auto
+```
+Realistic photo of the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) connected with its red clamp on the positive terminal and black clamp on the negative terminal of a car battery, under an open car hood, a hand pressing the unit's button, natural daylight, clean engine bay, shallow depth of field with the jump starter and clamps in sharp focus, authentic and believable, square 1:1, no text.
+```
+
+## Foto 4 · En uso con una moto
+```
+Realistic photo of the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) connected with its clamps to the battery of a 150cc street motorcycle, side cover removed so the battery is visible, a rider's gloved hand holding the unit, parked on a street in Argentina in daylight, focus on the jump starter and the battery connection, documentary realistic style, square 1:1, no text.
+```
+
+## Foto 5 · La linterna de noche
+```
+Night photo: the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) resting on the edge of an open car engine bay with its built-in LED flashlight turned on, the bright white beam lighting up the engine, dark road and car silhouette in the background, realistic low-light photography, the product and the light beam clearly visible, square 1:1, no text.
+```
+
+## Foto 6 · Tamaño (en la mano)
+```
+Realistic photo of an adult hand comfortably holding the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo and at its true real-world size, roughly the size of a large smartphone but thicker), next to a car key and a standard smartphone on a light wooden table for size comparison, soft daylight, sharp focus, clean minimal composition, square 1:1, no text.
+```
+> Las medidas exactas (en cm) y el peso conviene agregarlos después en Canva con los datos de la caja. La IA suele escribir mal los números.
+
+## Foto 7 · Regalo de Navidad (opcional)
+```
+Festive product photo: the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) placed in front of an open gift box with a red ribbon, a small decorated Christmas tree and warm fairy lights softly blurred in the background, a car key and a motorcycle key beside it, warm summer Christmas atmosphere (Argentina, December, no snow), product in sharp focus, square 1:1, no text.
+```
+
+### Antes de subirlas a Mercado Libre
+- **Tamaño:** mínimo **1200 × 1200 px**, para que el comprador pueda hacer zoom. Si la IA te la da más chica, agrandala con una app de "upscale" o con la skill `video-upscale`.
+- **Revisá que el producto sea idéntico al real:** botones, pinzas y colores. Si algo no coincide, no la subas.
+- **Ninguna foto con precio, "envío gratis" ni datos de contacto:** Mercado Libre no lo permite.
+- **Orden de subida:** 1 → 3 → 4 → 2 → 5 → 6 → 7. La primera es la principal y las de uso convencen más que la de accesorios.
