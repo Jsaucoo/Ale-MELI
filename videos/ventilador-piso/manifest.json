@@ -3,9 +3,9 @@
  "created": "2026-11-30T10:00:00",
  "id": "ventilador-piso-spot",
  "brief": {
-  "prompt": "video promocionando un ventilador de piso realista, con reseñas y comprobando la calidad del producto",
+  "prompt": "video promocionando un ventilador de piso realista, con rese\u00f1as y comprobando la calidad del producto (marca TITO, sin rese\u00f1as: datos t\u00e9cnicos y la misma persona lo prueba, 40 segundos)",
   "kind": "product",
-  "length_s": 20,
+  "length_s": 40,
   "aspect": "9:16",
   "fps": 24,
   "style": "realistic handheld-feel product demo, warm summer afternoon light in an Argentine apartment, natural colours, honest test-style shots, no glossy CGI look",
@@ -25,9 +25,9 @@
   "commercial_use": true,
   "defaults_used": [
    "fps 24",
-   "producto genérico: ventilador de pie 20\" negro (sin foto de referencia)",
-   "20 s por incluir pruebas y reseñas",
-   "entregables 9:16 (Mercado Libre/Instagram/TikTok) y 1:1"
+   "producto: ventilador de pie 20\" TITO (sin foto de referencia)",
+   "entregables 9:16 y 1:1",
+   "datos t\u00e9cnicos: completar con la caja o la publicaci\u00f3n"
   ]
  },
  "target": {
@@ -36,8 +36,8 @@
   "gpu": "L4",
   "vram_gb": 24,
   "budget": {
-   "max_gpu_minutes": 60,
-   "max_credits": 10,
+   "max_gpu_minutes": 100,
+   "max_credits": 15,
    "credit_unit": "compute units",
    "deadline_minutes": null
   }
@@ -49,14 +49,14 @@
   "still_variants": 2,
   "video_retries": 2,
   "continuity_regens": 2,
-  "max_renders": 40,
-  "max_gpu_minutes": 60,
+  "max_renders": 60,
+  "max_gpu_minutes": 100,
   "pass_mean": 4.0,
   "pass_min": 3
  },
  "gates": {
   "bible": "human",
-  "plan": "human",
+  "plan": "approved",
   "spend": "human",
   "final": "human"
  },
@@ -75,11 +75,11 @@
  },
  "bible": {
   "path": "ventilador-piso-spot/bible.md",
-  "logline": "Calor de verano en Buenos Aires: probamos el ventilador de pie y mostramos lo que dicen los compradores.",
+  "logline": "Calor de verano en Buenos Aires: un hombre prueba el ventilador de pie TITO de punta a punta.",
   "cast": [
    {
     "id": "fan",
-    "descriptor": "black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo",
+    "descriptor": "black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing",
     "ref_image": null,
     "seed": null
    },
@@ -99,7 +99,7 @@
    "id": "s01",
    "beat": "1 gancho: el calor",
    "start_s": 0.0,
-   "duration_s": 3,
+   "duration_s": 4,
    "type": "product",
    "framing": "medium",
    "camera": "static locked-off",
@@ -108,20 +108,20 @@
     "fan"
    ],
    "location": "living",
-   "narration": "¿Otro día de cuarenta grados?",
+   "narration": "\u00bfOtro d\u00eda de cuarenta grados?",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. A man in a light grey t-shirt sits on a sofa fanning himself with a paper, sweaty, at frame left; a black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo stands unplugged at frame right.",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. a man in his 30s with short dark hair and a light grey t-shirt sits on a sofa fanning himself with a paper, sweaty, at frame left; a black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing stands unplugged at frame right.",
     "seed": null
    },
    "video": {
     "route": "video.i2v",
     "status": "pending",
-    "prompt": "Static camera. The man wipes his forehead and reaches toward the fan.",
+    "prompt": "Static camera. The man wipes his forehead and looks at the fan.",
     "seed": null
    },
    "status": "pending",
@@ -129,8 +129,40 @@
   },
   {
    "id": "s02",
-   "beat": "2 prueba: caudal de aire",
-   "start_s": 3.0,
+   "beat": "2 armado",
+   "start_s": 4.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "medium close-up",
+   "camera": "slow push-in",
+   "cast": [
+    "tester",
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Lo armamos en un par de minutos, sin herramientas.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. a man in his 30s with short dark hair and a light grey t-shirt kneels on the wooden floor screwing the chrome grille onto the black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing, an open cardboard box with 'TITO' printed on it beside him.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in. His hands twist the grille ring until it clicks into place.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s03",
+   "beat": "3 prueba: caudal de aire",
+   "start_s": 8.0,
    "duration_s": 4,
    "type": "product",
    "framing": "wide",
@@ -139,29 +171,61 @@
     "fan"
    ],
    "location": "living",
-   "narration": "Lo probamos: a tres metros, las cintas se mueven igual.",
+   "narration": "Prueba uno: a tres metros, las cintas se mueven igual.",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. The black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo at frame left running, three thin coloured paper ribbons taped to a chair three metres away at frame right, a tape measure on the wooden floor between them.",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. The black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing at frame left running, three thin coloured paper ribbons taped to a chair three metres away at frame right, a tape measure on the wooden floor between them.",
     "seed": null
    },
    "video": {
     "route": "video.i2v",
     "status": "pending",
-    "prompt": "Slow push-in. The fan blades spin, the paper ribbons on the far chair flutter strongly in the airflow.",
+    "prompt": "Slow push-in. The blades spin, the paper ribbons on the far chair flutter strongly.",
     "seed": null
    },
    "status": "pending",
    "extra": []
   },
   {
-   "id": "s03",
-   "beat": "3 prueba: calidad y estabilidad",
-   "start_s": 7.0,
+   "id": "s04",
+   "beat": "4 prueba: velocidades",
+   "start_s": 12.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "close-up",
+   "camera": "static locked-off",
+   "cast": [
+    "tester",
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Prueba dos: tres velocidades, de brisa suave a bien fuerte.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. Close-up of a man's finger pressing the third speed button on the motor housing of the black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing, the TITO wordmark sharp and readable.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. The finger presses the button and the blades visibly speed up.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s05",
+   "beat": "5 prueba: estabilidad",
+   "start_s": 16.0,
    "duration_s": 4,
    "type": "product",
    "framing": "close-up",
@@ -170,30 +234,62 @@
     "fan"
    ],
    "location": "living",
-   "narration": "Base firme, rejilla metálica y tres velocidades.",
+   "narration": "Prueba tres: base pesada. En velocidad m\u00e1xima no se mueve.",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. Close-up of the round weighted black base and adjustable pole of the black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo, a hand pressing the third speed button on the motor housing.",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. Close-up of the round weighted black base and adjustable pole of the black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing on a wooden floor, the fan running at full speed above.",
     "seed": null
    },
    "video": {
     "route": "video.i2v",
     "status": "pending",
-    "prompt": "Slow orbit right. The finger presses the button, the blades speed up, the fan stays perfectly steady on its base.",
+    "prompt": "Slow orbit right. The fan runs at full speed and the base stays perfectly still.",
     "seed": null
    },
    "status": "pending",
    "extra": []
   },
   {
-   "id": "s04",
-   "beat": "4 prueba: ruido",
-   "start_s": 11.0,
-   "duration_s": 3,
+   "id": "s06",
+   "beat": "6 prueba: oscilaci\u00f3n",
+   "start_s": 20.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "medium",
+   "camera": "static locked-off",
+   "cast": [
+    "tester",
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Gira de lado a lado y llega a todo el living.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. a man in his 30s with short dark hair and a light grey t-shirt on the sofa at frame left, hair moving in the breeze, the black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing oscillating at frame right.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. The fan head slowly turns side to side; his hair and a plant leaf move as the airflow passes.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s07",
+   "beat": "7 prueba: ruido",
+   "start_s": 24.0,
+   "duration_s": 4,
    "type": "product",
    "framing": "medium",
    "camera": "static locked-off",
@@ -202,61 +298,93 @@
     "fan"
    ],
    "location": "bedroom",
-   "narration": "Y es silencioso: se puede dormir con él prendido.",
+   "narration": "Prueba cuatro: de noche es silencioso. Se duerme tranquilo.",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment bedroom at dusk. The man lies relaxed reading a book in bed, the black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo running beside the bed at frame right, curtains gently moving.",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment bedroom at dusk. a man in his 30s with short dark hair and a light grey t-shirt lies relaxed reading a book in bed, the black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing running beside the bed at frame right, curtains gently moving.",
     "seed": null
    },
    "video": {
     "route": "video.i2v",
     "status": "pending",
-    "prompt": "Static camera. Curtains sway softly in the breeze, the man turns a page calmly.",
+    "prompt": "Static camera. Curtains sway softly, the man turns a page calmly.",
     "seed": null
    },
    "status": "pending",
    "extra": []
   },
   {
-   "id": "s05",
-   "beat": "5 reseñas de compradores",
-   "start_s": 14.0,
-   "duration_s": 3,
+   "id": "s08",
+   "beat": "8 datos t\u00e9cnicos",
+   "start_s": 28.0,
+   "duration_s": 4,
    "type": "product",
    "framing": "medium",
    "camera": "slow push-in",
    "cast": [
     "fan"
    ],
-   "location": "living",
-   "narration": "Esto dicen quienes ya lo compraron.",
+   "location": "studio",
+   "narration": "Estos son sus datos t\u00e9cnicos.",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. The black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo running at frame lower half, a plain softly blurred wall above it, large empty space in the upper half for on-screen review text.",
+    "prompt": "Realistic product photo, vertical frame. The black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing at frame lower half on a light warm-grey seamless background, soft daylight, large empty space in the upper half for on-screen specification text.",
     "seed": null
    },
    "video": {
     "route": "video.i2v",
     "status": "pending",
-    "prompt": "Slow push-in; a soft breeze moves a plant leaf beside the fan.",
+    "prompt": "Slow push-in; the blades spin smoothly.",
     "seed": null
    },
    "status": "pending",
    "extra": []
   },
   {
-   "id": "s06",
-   "beat": "6 cierre",
-   "start_s": 17.0,
-   "duration_s": 3,
+   "id": "s09",
+   "beat": "9 veredicto",
+   "start_s": 32.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "medium",
+   "camera": "slow push-in",
+   "cast": [
+    "tester",
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Lo probamos todo, y pas\u00f3 cada prueba.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. a man in his 30s with short dark hair and a light grey t-shirt stands next to the running black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing, relaxed and cool, smiling and giving a thumbs up toward camera.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in. The man smiles, the breeze moves his t-shirt.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s10",
+   "beat": "10 cierre",
+   "start_s": 36.0,
+   "duration_s": 4,
    "type": "title",
    "framing": "wide",
    "camera": "slow push-in",
@@ -264,14 +392,14 @@
     "fan"
    ],
    "location": "studio",
-   "narration": "Ventilador de pie veinte pulgadas. Envío gratis.",
+   "narration": "Ventilador de pie TITO. Env\u00edo gratis.",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic product photo, vertical frame. The black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo standing at frame lower third on a light warm-grey seamless background, soft daylight, large empty space above for the end title.",
+    "prompt": "Realistic product photo, vertical frame. The black 20-inch floor standing fan with metal chrome grille, transparent blades, round weighted black base, adjustable height pole, three push-button speed controls and a white 'TITO' wordmark on the motor housing at frame lower third on a light warm-grey seamless background, soft daylight, large empty space above for the end title.",
     "seed": null
    },
    "video": {
