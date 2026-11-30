@@ -115,6 +115,22 @@ Texture: natural, slightly muted colors, realistic contrast, fine grain, visible
 Avoid: CGI look, 3D render, glossy showroom motorcycle, perfectly clean surfaces, oversaturated colors, HDR look, dramatic cinematic color grading, text or watermarks. Square 1:1.
 ```
 
+### Foto 3 · Corrección sobre una imagen ya generada (mismo chat, adjuntando la foto real del GB40)
+```
+Edit the previous image, keeping the same composition, camera angle, open hood and the man's hands. Fix these things so it looks like a real unedited photo:
+
+1. Product: replace the device with the exact NOCO Boost GB40 from the attached reference photo, copying its shape, colors, buttons and printed label exactly. Do not invent any words: if you cannot reproduce the label perfectly, turn the device slightly so the label is seen at an angle, partly in shadow and not readable.
+2. Pose: the device rests on the plastic engine cover next to the battery, not held in the air; one hand presses the power button with the thumb, the other hand rests naturally on the edge of the engine bay. Remove the pointing finger.
+3. Clamps: only one red clamp biting the positive terminal and one black clamp biting the negative terminal, metal jaws visibly gripping the terminals, cables slack and naturally curved, both cables going into the device.
+4. Battery: plain dark battery with a worn, faded sticker that has no readable text.
+5. Hands: slightly dirty fingertips, visible veins, natural skin texture, not retouched.
+6. Engine bay: more real dust, grime and small oil marks, faded matte plastics, no glossy or freshly cleaned surfaces.
+7. Background: an Argentine neighborhood street instead of an American suburb: a cracked concrete sidewalk, a street tree, a low brick or plastered wall and an old parked car, all out of focus. Remove the mailbox and the lawn.
+8. Light and focus: warm late afternoon sun from the right side, uneven light with real shadows inside the engine bay and under the hood; focus on the red clamp and the device, background softly blurred; slight smartphone-camera noise, natural white balance, slightly muted colors.
+
+No text anywhere in the image except the real product label. Square 1:1.
+```
+
 **Si igual se ve artificial**, pedile en el mismo chat cualquiera de estas correcciones:
 - `Make it look like an unedited photo taken with a smartphone camera: slight noise, natural white balance, nothing retouched.`
 - `Reduce the sharpness of the background and make the light more uneven and natural, with real shadows.`
