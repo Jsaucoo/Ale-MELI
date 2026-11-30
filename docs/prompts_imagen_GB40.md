@@ -91,13 +91,35 @@ Professional e-commerce photo of the NOCO Boost GB40 jump starter (keep it ident
 
 ## Foto 3 · En uso con un auto
 ```
-Realistic photo of the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) connected with its red clamp on the positive terminal and black clamp on the negative terminal of a car battery, under an open car hood, a hand pressing the unit's button, natural daylight, clean engine bay, shallow depth of field with the jump starter and clamps in sharp focus, authentic and believable, square 1:1, no text.
+Candid real-life photograph, not a render: the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) sitting on the edge of an open car engine bay, its red clamp bitten onto the positive battery terminal and the black clamp on the negative terminal, a man's hand with slightly dirty knuckles pressing the unit's button. The engine bay is a used 10-year-old family car: some dust, a few oil stains, faded plastic covers, worn battery terminals.
+
+Lighting: late afternoon sun coming low from the side and slightly behind, warm light raking across the engine and leaving soft, uneven shadows; the open hood throws a shadow over part of the engine, with natural fill light from the sky; a small specular highlight on the clamps' metal jaws. No studio light, no even flat lighting.
+
+Camera and focus: shot handheld from the eye level of a person standing over the engine, looking down at about 45 degrees, 35mm lens at f/2.8, focus locked exactly on the point where the red clamp touches the battery terminal; the jump starter is sharp, the back of the engine bay falls gradually out of focus, the foreground hood edge is slightly blurred. Composition slightly off-center, not perfectly symmetrical.
+
+Texture: natural color, slightly muted, realistic dynamic range with a few deep shadows, fine film-like grain, true-to-life skin texture on the hand.
+
+Avoid: CGI look, 3D render, plastic or glossy surfaces, perfectly clean engine, oversaturated colors, HDR halos, beauty-retouched skin, symmetrical composition, text or watermarks. Square 1:1.
 ```
 
 ## Foto 4 · En uso con una moto
 ```
-Realistic photo of the NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) connected with its clamps to the battery of a 150cc street motorcycle, side cover removed so the battery is visible, a rider's gloved hand holding the unit, parked on a street in Argentina in daylight, focus on the jump starter and the battery connection, documentary realistic style, square 1:1, no text.
+Candid real-life photograph, not a render: a rider crouching next to a 150cc street motorcycle (common Argentine commuter bike, a few years old, with small scratches and road dust) parked at the curb of a neighborhood street, side cover removed so the small battery is visible. The NOCO Boost GB40 jump starter (keep it identical to the attached reference photo) rests on the footpeg area with its clamps attached to the motorcycle battery terminals; the rider's hand in a worn leather glove holds the unit. Helmet on the seat, slightly out of focus.
+
+Lighting: soft overcast daylight, or open shade from a building, with gentle directional light coming from the left; soft natural shadows under the bike and inside the battery compartment; a subtle reflection on the motorcycle's tank and on the clamps' metal; no flash, no studio lighting.
+
+Camera and focus: shot handheld from a low angle at the rider's crouching height, 50mm lens at f/2.2, focus exactly on the jump starter and the clamp on the battery terminal; the glove and battery are sharp, the street, trees and parked cars behind melt into a natural creamy background blur; slight imperfect framing as if taken quickly by a friend.
+
+Texture: natural, slightly muted colors, realistic contrast, fine grain, visible material textures (worn leather, rubber, dusty plastic, scratched metal).
+
+Avoid: CGI look, 3D render, glossy showroom motorcycle, perfectly clean surfaces, oversaturated colors, HDR look, dramatic cinematic color grading, text or watermarks. Square 1:1.
 ```
+
+**Si igual se ve artificial**, pedile en el mismo chat cualquiera de estas correcciones:
+- `Make it look like an unedited photo taken with a smartphone camera: slight noise, natural white balance, nothing retouched.`
+- `Reduce the sharpness of the background and make the light more uneven and natural, with real shadows.`
+- `The surfaces look too clean and new: add realistic dust, small scratches and wear.`
+- `Change the camera angle to a closer shot of the clamps on the battery, focus on the clamp jaws, everything else softly blurred.`
 
 ## Foto 5 · La linterna de noche
 ```
