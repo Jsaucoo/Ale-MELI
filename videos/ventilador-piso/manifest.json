@@ -1,0 +1,336 @@
+{
+ "schema_version": "1.0",
+ "created": "2026-11-30T10:00:00",
+ "id": "ventilador-piso-spot",
+ "brief": {
+  "prompt": "video promocionando un ventilador de piso realista, con reseñas y comprobando la calidad del producto",
+  "kind": "product",
+  "length_s": 20,
+  "aspect": "9:16",
+  "fps": 24,
+  "style": "realistic handheld-feel product demo, warm summer afternoon light in an Argentine apartment, natural colours, honest test-style shots, no glossy CGI look",
+  "audio": {
+   "narration": true,
+   "music": true,
+   "sfx": true,
+   "lip_sync": false,
+   "music_file": null,
+   "language": "es"
+  },
+  "captions": "burned",
+  "deliverables": [
+   "9:16",
+   "1:1"
+  ],
+  "commercial_use": true,
+  "defaults_used": [
+   "fps 24",
+   "producto genérico: ventilador de pie 20\" negro (sin foto de referencia)",
+   "20 s por incluir pruebas y reseñas",
+   "entregables 9:16 (Mercado Libre/Instagram/TikTok) y 1:1"
+  ]
+ },
+ "target": {
+  "kind": "google_colab",
+  "url": "",
+  "gpu": "L4",
+  "vram_gb": 24,
+  "budget": {
+   "max_gpu_minutes": 60,
+   "max_credits": 10,
+   "credit_unit": "compute units",
+   "deadline_minutes": null
+  }
+ },
+ "tier": "standard",
+ "tier_reason": "Google Colab L4 24 GB",
+ "caps": {
+  "still_retries": 3,
+  "still_variants": 2,
+  "video_retries": 2,
+  "continuity_regens": 2,
+  "max_renders": 40,
+  "max_gpu_minutes": 60,
+  "pass_mean": 4.0,
+  "pass_min": 3
+ },
+ "gates": {
+  "bible": "human",
+  "plan": "human",
+  "spend": "human",
+  "final": "human"
+ },
+ "stages": {
+  "intake": "done",
+  "preflight": "pending",
+  "bible": "pending",
+  "plan": "pending",
+  "stills": "pending",
+  "video": "pending",
+  "continuity": "pending",
+  "audio": "pending",
+  "post": "pending",
+  "assembly": "pending",
+  "critique": "pending"
+ },
+ "bible": {
+  "path": "ventilador-piso-spot/bible.md",
+  "logline": "Calor de verano en Buenos Aires: probamos el ventilador de pie y mostramos lo que dicen los compradores.",
+  "cast": [
+   {
+    "id": "fan",
+    "descriptor": "black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo",
+    "ref_image": null,
+    "seed": null
+   },
+   {
+    "id": "tester",
+    "descriptor": "Argentine man in his 30s, short dark hair, light grey t-shirt, relaxed, real-person look",
+    "ref_image": null,
+    "seed": null
+   }
+  ],
+  "style": "realistic summer product demo, warm natural light",
+  "lut": null,
+  "voice": "natural friendly Rioplatense Spanish male VO, conversational, not salesy"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "beat": "1 gancho: el calor",
+   "start_s": 0.0,
+   "duration_s": 3,
+   "type": "product",
+   "framing": "medium",
+   "camera": "static locked-off",
+   "cast": [
+    "tester",
+    "fan"
+   ],
+   "location": "living",
+   "narration": "¿Otro día de cuarenta grados?",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. A man in a light grey t-shirt sits on a sofa fanning himself with a paper, sweaty, at frame left; a black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo stands unplugged at frame right.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. The man wipes his forehead and reaches toward the fan.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s02",
+   "beat": "2 prueba: caudal de aire",
+   "start_s": 3.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "wide",
+   "camera": "slow push-in",
+   "cast": [
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Lo probamos: a tres metros, las cintas se mueven igual.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. The black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo at frame left running, three thin coloured paper ribbons taped to a chair three metres away at frame right, a tape measure on the wooden floor between them.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in. The fan blades spin, the paper ribbons on the far chair flutter strongly in the airflow.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s03",
+   "beat": "3 prueba: calidad y estabilidad",
+   "start_s": 7.0,
+   "duration_s": 4,
+   "type": "product",
+   "framing": "close-up",
+   "camera": "slow orbit",
+   "cast": [
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Base firme, rejilla metálica y tres velocidades.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. Close-up of the round weighted black base and adjustable pole of the black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo, a hand pressing the third speed button on the motor housing.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow orbit right. The finger presses the button, the blades speed up, the fan stays perfectly steady on its base.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s04",
+   "beat": "4 prueba: ruido",
+   "start_s": 11.0,
+   "duration_s": 3,
+   "type": "product",
+   "framing": "medium",
+   "camera": "static locked-off",
+   "cast": [
+    "tester",
+    "fan"
+   ],
+   "location": "bedroom",
+   "narration": "Y es silencioso: se puede dormir con él prendido.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment bedroom at dusk. The man lies relaxed reading a book in bed, the black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo running beside the bed at frame right, curtains gently moving.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. Curtains sway softly in the breeze, the man turns a page calmly.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s05",
+   "beat": "5 reseñas de compradores",
+   "start_s": 14.0,
+   "duration_s": 3,
+   "type": "product",
+   "framing": "medium",
+   "camera": "slow push-in",
+   "cast": [
+    "fan"
+   ],
+   "location": "living",
+   "narration": "Esto dicen quienes ya lo compraron.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic photo, vertical frame, natural warm afternoon light through a window, Argentine apartment living room. The black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo running at frame lower half, a plain softly blurred wall above it, large empty space in the upper half for on-screen review text.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in; a soft breeze moves a plant leaf beside the fan.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s06",
+   "beat": "6 cierre",
+   "start_s": 17.0,
+   "duration_s": 3,
+   "type": "title",
+   "framing": "wide",
+   "camera": "slow push-in",
+   "cast": [
+    "fan"
+   ],
+   "location": "studio",
+   "narration": "Ventilador de pie veinte pulgadas. Envío gratis.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein_base",
+    "status": "pending",
+    "prompt": "Realistic product photo, vertical frame. The black 20-inch floor standing fan with metal chrome grille, five transparent blades, round weighted black base, adjustable height pole, three push-button speed controls on the motor housing, no logo standing at frame lower third on a light warm-grey seamless background, soft daylight, large empty space above for the end title.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in; the blades spin smoothly.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  }
+ ],
+ "audio": {
+  "voiceover": {
+   "route": "audio.voice",
+   "status": "pending",
+   "params": {},
+   "seed": 3
+  },
+  "music": {
+   "route": "audio.music",
+   "status": "pending",
+   "params": {
+    "tags": "light upbeat acoustic summer groove, 100 bpm, ukulele and soft percussion, positive, no vocals",
+    "lyrics": "[instrumental]"
+   }
+  },
+  "sfx": [
+   {
+    "route": "audio.sfx",
+    "status": "pending",
+    "params": {
+     "prompt": "electric floor fan switching on, steady soft whirring airflow, room tone",
+     "seconds": 4
+    }
+   }
+  ]
+ },
+ "post": [],
+ "assembly": {
+  "status": "pending",
+  "xfade": 0.0,
+  "beats_file": null,
+  "captions": "burned",
+  "exports": [
+   {
+    "aspect": "1:1",
+    "method": "crop",
+    "file": null
+   }
+  ],
+  "output": null
+ },
+ "cost": {
+  "renders": 0,
+  "estimate_gpu_minutes": null,
+  "actual_gpu_minutes": 0,
+  "rates_s_per_render": {},
+  "rates_note": "unverified assumptions"
+ },
+ "log": []
+}
