@@ -8,7 +8,7 @@
   "length_s": 30,
   "aspect": "9:16",
   "fps": 24,
-  "style": "realistic warm summer product commercial, bright natural daylight in a modern Argentine home, clean whites and soft wood tones, natural skin, 35mm film still",
+  "style": "realistic warm summer product commercial, bright natural daylight in a modern Argentine home, black product accents, Liliana red end card, clean whites and soft wood tones, natural skin, 35mm film still",
   "audio": {
    "narration": true,
    "music": true,
@@ -31,19 +31,21 @@
    "voz en off rioplatense + música + sfx",
    "subtítulos quemados (vertical)",
    "uso comercial: sí (es para vender)",
-   "modelo de ventilador genérico blanco 20\" hasta tener foto real del Liliana; la marca va en texto, no generada en la imagen",
-   "destino Google Colab L4, tope 10 unidades (pendiente de aprobación)"
+   "producto: foto real del usuario (inputs/product_ref.png), ventilador de pie negro 3 aspas",
+   "logo Liliana (inputs/logo_liliana.png) solo en la placa final, agregado en el armado, no generado por IA",
+   "funciones dichas solo las visibles en la foto: 3 aspas, base pesada, altura regulable",
+   "destino ComfyUI (pendiente: local o Comfy Cloud y URL)"
   ]
  },
  "target": {
-  "kind": "google_colab",
+  "kind": "other",
   "url": "",
-  "gpu": "L4",
-  "vram_gb": 24,
+  "gpu": "",
+  "vram_gb": 0,
   "budget": {
    "max_gpu_minutes": 90,
-   "max_credits": 10,
-   "credit_unit": "compute units",
+   "max_credits": null,
+   "credit_unit": "",
    "deadline_minutes": null
   }
  },
@@ -60,7 +62,7 @@
   "pass_min": 3
  },
  "gates": {
-  "bible": "human",
+  "bible": "approved",
   "plan": "approved",
   "spend": "human",
   "final": "human"
@@ -84,8 +86,8 @@
   "cast": [
    {
     "id": "fan",
-    "descriptor": "white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text",
-    "ref_image": null,
+    "descriptor": "black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs",
+    "ref_image": "ventilador-liliana-30s/inputs/product_ref.png",
     "seed": null
    },
    {
@@ -156,7 +158,7 @@
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. Hero shot: a white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text standing at frame centre in the living room, sunlight from a window at frame left, a green plant beside it.",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. Hero shot: a black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs standing at frame centre in the living room, sunlight from a window at frame left, a green plant beside it.",
     "seed": null
    },
    "video": {
@@ -188,7 +190,7 @@
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. The woman stands at frame right with her eyes closed and her hair blowing back, the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text running at frame left, white curtains billowing.",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. The woman stands at frame right with her eyes closed and her hair blowing back, the black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs running at frame left, white curtains billowing.",
     "seed": null
    },
    "video": {
@@ -213,14 +215,14 @@
     "kid"
    ],
    "location": "living",
-   "narration": "Oscila y llega a cada rincón.",
+   "narration": "Lleva el aire a cada rincón.",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. The white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text at frame centre-left oscillating, the girl in a yellow t-shirt drawing at a table at frame right, paper sheets on the table.",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. The black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs at frame centre-left oscillating, the girl in a yellow t-shirt drawing at a table at frame right, paper sheets on the table.",
     "seed": null
    },
    "video": {
@@ -244,20 +246,20 @@
     "fan"
    ],
    "location": "living",
-   "narration": "Rejilla metálica, base firme y velocidades a tu medida.",
+   "narration": "Tres aspas grandes, más aire. Y una base firme que no se mueve.",
    "sfx": null,
    "chain_from": null,
    "transition_in": "cut",
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. Close-up of the white metal grille and the white motor housing of the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text, a hand turning the rotary speed knob.",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, modern Argentine home with white walls and light wood floor. Close-up of the three wide curved dark charcoal blades behind the black wire grille and the champagne-silver centre badge of the black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs, then the heavy round black base with four oval cut-outs in soft focus below.",
     "seed": null
    },
    "video": {
     "route": "video.i2v",
     "status": "pending",
-    "prompt": "Slow orbit left. The hand turns the knob; the blades speed up smoothly; the fan stays steady.",
+    "prompt": "Slow orbit left. The three blades spin up behind the grille; the fan stays perfectly steady on its heavy base.",
     "seed": null
    },
    "status": "pending",
@@ -283,7 +285,7 @@
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, bright Argentine bedroom with white walls and light wood floor. The woman adjusts the telescopic pole of the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text next to a bed with white sheets.",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, bright warm summer daylight, bright Argentine bedroom with white walls and light wood floor. The woman adjusts the telescopic pole of the black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs next to a bed with white sheets.",
     "seed": null
    },
    "video": {
@@ -315,7 +317,7 @@
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic photo, vertical frame, 35mm film still, soft blue moonlight and a warm bedside lamp, Argentine child's bedroom at night. The girl asleep peacefully in bed, the white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text running on low speed beside the bed at frame right, curtains moving softly.",
+    "prompt": "Realistic photo, vertical frame, 35mm film still, soft blue moonlight and a warm bedside lamp, Argentine child's bedroom at night. The girl asleep peacefully in bed, the black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs running on low speed beside the bed at frame right, curtains moving softly.",
     "seed": null
    },
    "video": {
@@ -346,7 +348,7 @@
    "still": {
     "route": "still.klein_base",
     "status": "pending",
-    "prompt": "Realistic product photo, vertical frame. The white 20-inch Liliana-style floor standing fan, round white metal grille with silver centre badge, five translucent light-grey blades, white motor housing with rotary speed knob, telescopic white pole, round weighted white base, no visible text standing at frame lower third on a soft light-blue seamless background, bright even studio light, large empty space above for the end title.",
+    "prompt": "Realistic product photo, vertical frame. The black 20-inch floor standing fan with a black circular wire grille of dense thin radial spokes, three wide curved dark charcoal blades, small round champagne-silver centre badge, short chrome upper pole over a black telescopic lower pole, heavy round black base with four oval cut-outs standing at frame lower third on a solid red seamless (#E30613) background, bright even studio light, large empty space above for the end title.",
     "seed": null
    },
    "video": {
@@ -407,5 +409,10 @@
   "rates_s_per_render": {},
   "rates_note": "unverified assumptions"
  },
- "log": []
+ "log": [
+  {
+   "t": "2026-11-30",
+   "event": "user approved shot plan; product photo and logo received; target changed from Google Colab to ComfyUI"
+  }
+ ]
 }
