@@ -85,6 +85,35 @@ STYLE: clean, professional and punchy, Instagram retail ad, strong visual hierar
 
 ---
 
+## Versión 2 · Textos del flyer de $140.000 con fondo y baterías del flyer de $XX.XXX
+
+**Cómo usarlo:** en el mismo chat, **adjuntá las dos imágenes** que ya generaste:
+- **Imagen 1:** el flyer cuadrado del **$140.000**, para el orden de los textos.
+- **Imagen 2:** el flyer vertical del **$XX.XXX**, para el fondo y las baterías.
+
+Si querés también la 12x65, cambiá `12x75` por `12x65` y el precio (las dos veces en cada caso).
+
+```
+Create a new square 1:1 Instagram flyer (1080x1080 px) by combining the two attached images:
+
+- From IMAGE 1 (the square flyer with "$140.000"): copy the TEXT STRUCTURE AND LAYOUT exactly - same texts, same order, same positions, same fonts and yellow/white/red color treatment.
+- From IMAGE 2 (the vertical flyer with "$XX.XXX"): copy the BACKGROUND AND THE BATTERIES - the dark charcoal background with blue electric lightning bolts on both sides, the TITO battery big in the center, the dark blue WILLARD battery partially visible behind it on the left, and the white and yellow MOURA battery partially visible behind it on the right, slightly out of focus. Keep the TITO battery exactly as it looks in image 2 (same shape, black case, red cap, yellow TITO label).
+
+LAYOUT, from top to bottom (texts in Spanish, spelled EXACTLY like this, no other words):
+1) Top row: the three brand logos as in image 1: "Willard" (red) on the left, "MOURA" in the center, "TITO" with checkered flags on the right.
+2) Big headline: "BATERÍA" in bold white and "12x75" in bold yellow with a dark outline.
+3) Center: the TITO battery from image 2, large, with the WILLARD and MOURA batteries behind it at the sides and the blue lightning background.
+4) On the right side, overlapping the battery: a round dark badge with a gold ring that says "SERVICIO" in yellow and "24HS" big in BRIGHT RED (#FF1A1A) with a white outline.
+5) Under the battery: a slanted bright yellow banner with the price in huge heavy black numbers: "$140.000"
+6) Under the price: a slanted yellow ribbon with "ENVÍO E INSTALACIÓN GRATIS" in bold black, and under it in white italic bold: "¡SIN COSTO A DOMICILIO!" next to a yellow delivery truck icon driving to the right with speed lines.
+7) Smaller white italic text: "Entregando tu batería usada"
+8) Bottom bar (dark navy band, full width): "MEDIOS DE PAGO:" in yellow, then in white: "Efectivo • Transferencia • Tarjeta de crédito • Tarjeta de débito"
+
+STYLE: punchy retail Instagram ad, high contrast, sharp text, the TITO battery is clearly the main product. Do not invent extra words, phone numbers or logos. Do not change the TITO label. No watermarks.
+```
+
+---
+
 ## Correcciones rápidas (pegar en el mismo chat)
 - **Texto con errores:** `Fix the text: spell every word exactly as in my prompt, in Spanish, and remove any other words.`
 - **El 24HS no resalta:** `Make "EN 24HS" much bigger, bright red #FF1A1A with a white outline, right under the headline.`
