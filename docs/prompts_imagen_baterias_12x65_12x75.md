@@ -172,6 +172,26 @@ Spell all texts exactly as written, in Spanish. Do not add any other words, numb
 
 ---
 
+## Versión 5 · Cambiar el texto de la camioneta por la garantía
+
+**Cómo usarlo:** adjuntá el flyer ya hecho (el de la VARTA) y pegá esto.
+
+```
+Edit the attached flyer. Keep EVERYTHING exactly as it is - batteries, headline, "LAS 24HS", badge, price, starburst, background, bottom "MEDIOS DE PAGO" bar, fonts, colors, sizes and positions. Keep the 🔧🧰🚚 icons and the white truck with red speed lines exactly where they are.
+
+Only change the text next to the truck. Replace "Envío e instalación a domicilio" with these two lines, in the same position, left-aligned next to the truck, sized to fit comfortably in that space without touching the edges:
+Line 1, bold white, same size as the current text: "Garantía de 6, 12 y hasta 24 meses"
+Line 2, slightly smaller, bold yellow: "Respaldo nuestro y de fábrica"
+
+Spell the texts exactly as written, in Spanish, with the accents. Do not add any other words. No watermarks.
+```
+
+Otras opciones de texto, si no entra bien:
+- Más corto: `Garantía hasta 24 meses` / `Nuestra y de fábrica`
+- Una sola línea: `Hasta 24 meses de garantía oficial`
+
+---
+
 ## Correcciones rápidas (pegar en el mismo chat)
 - **Texto con errores:** `Fix the text: spell every word exactly as in my prompt, in Spanish, and remove any other words.`
 - **El 24HS no resalta:** `Make "EN 24HS" much bigger, bright red #FF1A1A with a white outline, right under the headline.`
