@@ -136,6 +136,42 @@ Para la **12x65**, agregá al final: `Also change "12 X 75" to "12 X 65" and the
 
 ---
 
+## Versión 4 · Mismo flyer con VARTA al centro, Volta y Willard Dynasty a los costados ($165.000)
+
+**Cómo usarlo:** adjuntá 4 imágenes en este orden:
+1. El flyer vertical (el de "LAS 24HS").
+2. La foto de la **VARTA Silver**.
+3. La foto de la **VOLTA**.
+4. La foto de la **Willard DYNasty**.
+
+```
+Edit IMAGE 1 (the vertical battery flyer). Keep the exact same format and design: vertical layout, dark charcoal background with blue electric lightning on both sides, the same headline, the same yellow starburst price sticker, the same "12 X __" badge style, the same bottom "MEDIOS DE PAGO" bar, fonts, colors, sizes and positions. Only change the batteries, the price, the badge and the icons:
+
+1) BATTERIES (replace the three batteries in the flyer):
+- CENTER, large and in sharp focus, as the main product: the VARTA Silver battery from IMAGE 2 (light grey case, blue and yellow VARTA logo, "SILVER" label). Keep it identical to image 2.
+- BEHIND IT ON THE LEFT, smaller and slightly out of focus, partially hidden: the VOLTA battery from IMAGE 3 (black case, white "VOLTA" logo with orange and checkered graphics, blue and red terminal caps).
+- BEHIND IT ON THE RIGHT, smaller and slightly out of focus, partially hidden: the Willard DYNasty battery from IMAGE 4 (black case with carry strap, white and blue "DYNasty" label, red terminal cap).
+The VARTA must clearly stand out in front. Do not change or invent any text on the battery labels: if a label cannot be reproduced perfectly, keep it at an angle and not readable.
+
+2) TOP HEADLINE (same as image 1):
+Line 1, bold white with a thin dark outline: "ENVÍO E INSTALACIÓN A DOMICILIO"
+Line 2, very large, BRIGHT RED (#FF1A1A) with a white outline and soft red glow: "LAS 24HS"
+
+3) BADGE next to the VARTA: "12 X 70"
+
+4) PRICE inside the yellow starburst, huge heavy black numbers: "$165.000" and under it, smaller: "Entregando tu batería usada"
+
+5) BOTTOM SERVICE LINE: keep the white truck with red speed lines and the text, and put a wrench emoji 🔧 and a toolbox emoji 🧰 before the truck emoji 🚚, so it reads: 🔧🧰🚚 Envío e instalación a domicilio
+
+6) BOTTOM BAR unchanged: "MEDIOS DE PAGO: Efectivo · Transferencia · Tarjeta de crédito y débito"
+
+Spell all texts exactly as written, in Spanish. Do not add any other words, numbers or logos. No watermarks.
+```
+
+> La VARTA de la foto es la **VA70ND, de 70 Ah**, por eso el badge dice **"12 X 70"**. Si vas a vender una VARTA de 75 Ah, cambiá el badge a `"12 X 75"`.
+
+---
+
 ## Correcciones rápidas (pegar en el mismo chat)
 - **Texto con errores:** `Fix the text: spell every word exactly as in my prompt, in Spanish, and remove any other words.`
 - **El 24HS no resalta:** `Make "EN 24HS" much bigger, bright red #FF1A1A with a white outline, right under the headline.`
