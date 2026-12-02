@@ -114,6 +114,28 @@ STYLE: punchy retail Instagram ad, high contrast, sharp text, the TITO battery i
 
 ---
 
+## Versión 3 · Edición del flyer vertical (12x75 a $136.000, "las 24hs")
+
+**Cómo usarlo:** adjuntá el flyer vertical del **$XX.XXX** y pegá esto. La IA solo cambia lo que se pide y deja el resto igual.
+
+```
+Edit the attached flyer. Keep EVERYTHING exactly as it is - same vertical format, dark background with blue lightning, the TITO battery in the center, the WILLARD and MOURA batteries behind it, the "12 X 75" badge, the yellow starburst, the "Entregando tu batería usada" text, the bottom "MEDIOS DE PAGO" bar, fonts, colors, sizes and positions. Only make these 3 changes:
+
+1) TOP HEADLINE: replace the current headline ("SERVICIO DE ENVÍO E INSTALACIÓN GRATIS" / "EN 24HS") with these two lines, in the same position, size and font:
+Line 1, in bold white with a thin dark outline: "ENVÍO E INSTALACIÓN A DOMICILIO"
+Line 2, very large, in BRIGHT RED (#FF1A1A) with a white outline and a soft red glow, exactly like the current "EN 24HS": "LAS 24HS"
+
+2) PRICE: inside the yellow starburst, replace "$XX.XXX" with "$136.000" in the same huge heavy black font. Keep "Entregando tu batería usada" under it.
+
+3) BOTTOM SERVICE LINE: keep the text "Envío e instalación a domicilio" and the white truck with red speed lines, and add a wrench emoji 🔧 next to the truck emoji 🚚 (the wrench just before the truck, same size and style as emoji icons), so it reads: 🔧🚚 Envío e instalación a domicilio
+
+Spell all texts exactly as written, in Spanish. Do not add any other words, numbers or logos. Do not change the TITO label. No watermarks.
+```
+
+Para la **12x65**, agregá al final: `Also change "12 X 75" to "12 X 65" and the price to "$[precio 12x65]".`
+
+---
+
 ## Correcciones rápidas (pegar en el mismo chat)
 - **Texto con errores:** `Fix the text: spell every word exactly as in my prompt, in Spanish, and remove any other words.`
 - **El 24HS no resalta:** `Make "EN 24HS" much bigger, bright red #FF1A1A with a white outline, right under the headline.`
